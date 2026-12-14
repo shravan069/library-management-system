@@ -5,6 +5,13 @@ Thymeleaf and an embedded H2 database**. It ships with a seeded catalogue of **6
 general books, academic textbooks, manga and manhwa - and lets you run the everyday library desk work:
 search the shelf, register members, issue a copy, take it back, and track overdue fines.
 
+## Live demo
+
+<https://library-management-system-km0l.onrender.com> - this build, running on Render's free plan.
+
+It sleeps after 15 minutes with no visitors, so the first visit after a quiet spell takes about a minute
+to wake, and the free instance has no persistent disk, so the library data reseeds on every restart.
+
 ## Quick start
 
 You need Java 17 or newer. Nothing else - the Maven wrapper is included.
