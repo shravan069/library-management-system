@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments/layout :: head('Members')}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav('members')}"></header>
+<main>
+    <div th:replace="~{fragments/layout :: flash}"></div>
+    <div class="pagehead">
+        <div>
+            <h1>Members</h1>
+            <p class="muted"><span th:text="${members.size()}">0</span> registered borrowers</p>
+        </div>
+        <a class="btn primary" th:href="@{/members/new}">Add a member</a>
+    </div>
+    <table class="table">
+        <thead>
+        <tr><th>Name</th><th>Email</th><th>Phone</th><th>Joined</th><th></th></tr>
+        </thead>
+        <tbody>
+        <tr th:each="m : ${members}">
+            <td><a th:href="@{/members/{id}(id=${m.id})}" th:text="${m.name}">Name</a></td>
+            <td th:text="${m.email}">email</td>
+            <td th:text="${m.phone}">phone</td>
+            <td th:text="${m.joinedOn}">2026-01-01</td>
+            <td class="right"><a class="btn small" th:href="@{/members/{id}(id=${m.id})}">Open</a></td>
+        </tr>
+        </tbody>
+    </table>
+</main>
+<footer th:replace="~{fragments/layout :: foot}"></footer>
+</body>
+</html>

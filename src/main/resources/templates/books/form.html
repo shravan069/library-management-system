@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments/layout :: head('Add a title')}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav('books')}"></header>
+<main class="narrow">
+    <div th:replace="~{fragments/layout :: flash}"></div>
+    <p><a class="back" th:href="@{/books}">&larr; Catalogue</a></p>
+    <h1>Add a title</h1>
+    <p class="muted">The catalogue code is assigned automatically from the shelf.</p>
+
+    <form method="post" th:action="@{/books}" class="stack card-form">
+        <label>Title<input type="text" name="title" required maxlength="300"/></label>
+        <label>Author<input type="text" name="author" required maxlength="300"/></label>
+        <label>Category
+            <input type="text" name="category" list="category-options" required maxlength="120"/>
+            <datalist id="category-options">
+                <option th:each="c : ${categories}" th:value="${c}"></option>
+            </datalist>
+        </label>
+        <label>Shelf
+            <select name="kind" required>
+                <option th:each="k : ${kinds}" th:value="${k}" th:text="${k.label}">Book</option>
+            </select>
+        </label>
+        <label>Copies<input type="number" name="copies" value="3" min="1" max="999" required/></label>
+        <button class="btn primary" type="submit">Add to catalogue</button>
+    </form>
+</main>
+<footer th:replace="~{fragments/layout :: foot}"></footer>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments/layout :: head(${member.name})}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav('members')}"></header>
+<main>
+    <div th:replace="~{fragments/layout :: flash}"></div>
+    <p><a class="back" th:href="@{/members}">&larr; Members</a></p>
+
+    <h1 th:text="${member.name}">Member</h1>
+    <dl class="facts inline">
+        <dt>Email</dt><dd th:text="${member.email}">email</dd>
+        <dt>Phone</dt><dd th:text="${member.phone}">phone</dd>
+        <dt>Joined</dt><dd th:text="${member.joinedOn}">date</dd>
+        <dt>Out now</dt><dd th:text="${activeCount}">0</dd>
+    </dl>
+
+    <h2>Borrowing history</h2>
+    <table class="table">
+        <thead>
+        <tr><th>Title</th><th>Issued</th><th>Due</th><th>Returned</th><th class="right">Fine</th><th></th></tr>
+        </thead>
+        <tbody>
+        <tr th:each="loan : ${loans}">
+            <td><a th:href="@{/books/{id}(id=${loan.book.id})}" th:text="${loan.book.title}">Title</a></td>
+            <td th:text="${loan.issuedOn}">2026-01-01</td>
+            <td th:text="${loan.dueOn}">2026-01-15</td>
+            <td th:text="${loan.returnedOn != null ? loan.returnedOn : '—'}">—</td>
+            <td class="right" th:text="${loan.fineAmount > 0 ? 'Rs ' + loan.fineAmount : '—'}">—</td>
+            <td class="right">
+                <form method="post" th:if="${!loan.returned}"
+                      th:action="@{/loans/{id}/return(id=${loan.id})}">
+                    <button class="btn small" type="submit">Return</button>
+                </form>
+            </td>
+        </tr>
+        <tr th:if="${loans.isEmpty()}">
+            <td colspan="6" class="muted">No loans yet.</td>
+        </tr>
+        </tbody>
+    </table>
+</main>
+<footer th:replace="~{fragments/layout :: foot}"></footer>
+</body>
+</html>

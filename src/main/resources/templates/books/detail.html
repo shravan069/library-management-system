@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments/layout :: head(${book.title})}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav('books')}"></header>
+<main>
+    <div th:replace="~{fragments/layout :: flash}"></div>
+
+    <p><a class="back" th:href="@{/books}">&larr; Catalogue</a></p>
+
+    <div class="split">
+        <div class="panel">
+            <h1 th:text="${book.title}">Title</h1>
+            <p class="muted" th:text="${book.author}">Author</p>
+            <dl class="facts">
+                <dt>Code</dt><dd class="mono" th:text="${book.catalogCode}">BK-0001</dd>
+                <dt>Category</dt><dd th:text="${book.category}">Category</dd>
+                <dt>Shelf</dt><dd th:text="${book.kind.label}">Book</dd>
+                <dt>Copies</dt>
+                <dd>
+                    <span th:classappend="${book.availableCopies > 0} ? 'ok-text' : 'bad-text'"
+                          th:text="${book.availableCopies} + ' available of ' + ${book.totalCopies}">2 of 3</span>
+                </dd>
+            </dl>
+        </div>
+
+        <div class="panel">
+            <h2>Issue this copy</h2>
+            <form method="post" th:action="@{/books/{id}/issue(id=${book.id})}" class="stack" th:if="${book.availableCopies > 0}">
+                <label>Member
+                    <select name="memberId" required>
+                        <option th:each="m : ${members}" th:value="${m.id}"
+                                th:text="${m.name} + ' · ' + ${m.email}">Member</option>
+                    </select>
+                </label>
+                <p class="muted">Due back in <span th:text="${loanDays}">14</span> days.</p>
+                <button class="btn primary" type="submit">Issue</button>
+            </form>
+            <p class="muted" th:if="${book.availableCopies == 0}">Every copy is out on loan right now.</p>
+        </div>
+    </div>
+</main>
+<footer th:replace="~{fragments/layout :: foot}"></footer>
+</body>
+</html>

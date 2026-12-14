@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments/layout :: head('Dashboard')}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav('')}"></header>
+<main>
+    <div th:replace="~{fragments/layout :: flash}"></div>
+
+    <section class="hero">
+        <div>
+            <h1>Catalogue, members and loans in one place</h1>
+            <p class="muted">Search the shelf, issue a copy, take it back and see the fine. Loans run
+                <strong th:text="${loanDays}">14</strong> days, fines are
+                <strong th:text="'Rs ' + ${finePerDay} + '/day'">Rs 5/day</strong> after that.</p>
+        </div>
+        <div class="hero-actions">
+            <a class="btn primary" th:href="@{/books}">Browse catalogue</a>
+            <a class="btn" th:href="@{/loans}">Issue / return</a>
+        </div>
+    </section>
+
+    <section class="cards">
+        <div class="card">
+            <span class="card-label">Titles</span>
+            <strong th:text="${stats.titles}">0</strong>
+            <span class="card-note" th:text="${stats.copies} + ' copies on the shelf'">0 copies</span>
+        </div>
+        <div class="card">
+            <span class="card-label">Available now</span>
+            <strong th:text="${stats.availableCopies}">0</strong>
+            <span class="card-note" th:text="${stats.onLoan} + ' copies out on loan'">0 out</span>
+        </div>
+        <div class="card">
+            <span class="card-label">Members</span>
+            <strong th:text="${stats.members}">0</strong>
+            <span class="card-note">registered borrowers</span>
+        </div>
+        <div class="card" th:classappend="${stats.overdue > 0} ? 'warn'">
+            <span class="card-label">Overdue</span>
+            <strong th:text="${stats.overdue}">0</strong>
+            <span class="card-note">copies past their due date</span>
+        </div>
+    </section>
+
+    <section class="split">
+        <div class="panel">
+            <h2>Collection mix</h2>
+            <ul class="mix">
+                <li><span>Books</span><strong th:text="${stats.titles - stats.academic - stats.manga - stats.manhwa}">0</strong></li>
+                <li><span>Academic</span><strong th:text="${stats.academic}">0</strong></li>
+                <li><span>Manga</span><strong th:text="${stats.manga}">0</strong></li>
+                <li><span>Manhwa</span><strong th:text="${stats.manhwa}">0</strong></li>
+            </ul>
+            <div class="panel-actions">
+                <a class="btn small" th:href="@{/books(new=true)}">Add a title</a>
+                <a class="btn small" th:href="@{/members/new}">Add a member</a>
+            </div>
+        </div>
+
+        <div class="panel">
+            <h2>Due soonest</h2>
+            <table class="table" th:if="${!recent.isEmpty()}">
+                <thead>
+                <tr><th>Title</th><th>Member</th><th>Due</th></tr>
+                </thead>
+                <tbody>
+                <tr th:each="loan : ${recent}">
+                    <td th:text="${loan.book.title}">Title</td>
+                    <td th:text="${loan.member.name}">Member</td>
+                    <td th:text="${loan.dueOn}">2026-01-01</td>
+                </tr>
+                </tbody>
+            </table>
+            <p class="muted" th:if="${recent.isEmpty()}">Nothing is out on loan right now.</p>
+        </div>
+    </section>
+</main>
+<footer th:replace="~{fragments/layout :: foot}"></footer>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments/layout :: head('Add a member')}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav('members')}"></header>
+<main class="narrow">
+    <div th:replace="~{fragments/layout :: flash}"></div>
+    <p><a class="back" th:href="@{/members}">&larr; Members</a></p>
+    <h1>Add a member</h1>
+    <form method="post" th:action="@{/members}" class="stack card-form">
+        <label>Name<input type="text" name="name" required maxlength="200"/></label>
+        <label>Email<input type="email" name="email" required maxlength="200"/></label>
+        <label>Phone<input type="text" name="phone" maxlength="30"/></label>
+        <button class="btn primary" type="submit">Register member</button>
+    </form>
+</main>
+<footer th:replace="~{fragments/layout :: foot}"></footer>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments/layout :: head('On loan')}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav('loans')}"></header>
+<main>
+    <div th:replace="~{fragments/layout :: flash}"></div>
+    <div class="pagehead">
+        <div>
+            <h1>On loan</h1>
+            <p class="muted"><span th:text="${loans.size()}">0</span> copies are out. Return one to put it back on the shelf.</p>
+        </div>
+        <a class="btn" th:href="@{/books}">Issue another</a>
+    </div>
+    <table class="table">
+        <thead>
+        <tr><th>Title</th><th>Member</th><th>Issued</th><th>Due</th><th>Status</th><th></th></tr>
+        </thead>
+        <tbody>
+        <tr th:each="loan : ${loans}" th:classappend="${loan.overdue} ? 'row-warn'">
+            <td><a th:href="@{/books/{id}(id=${loan.book.id})}" th:text="${loan.book.title}">Title</a></td>
+            <td><a th:href="@{/members/{id}(id=${loan.member.id})}" th:text="${loan.member.name}">Member</a></td>
+            <td th:text="${loan.issuedOn}">2026-01-01</td>
+            <td th:text="${loan.dueOn}">2026-01-15</td>
+            <td>
+                <span class="badge ok" th:if="${!loan.overdue}">On time</span>
+                <span class="badge bad" th:if="${loan.overdue}"
+                      th:text="'Overdue ' + ${loan.daysOverdue} + 'd · Rs ' + ${loan.daysOverdue * finePerDay}">Overdue</span>
+            </td>
+            <td class="right">
+                <form method="post" th:action="@{/loans/{id}/return(id=${loan.id})}">
+                    <button class="btn small primary" type="submit">Return</button>
+                </form>
+            </td>
+        </tr>
+        <tr th:if="${loans.isEmpty()}">
+            <td colspan="6" class="muted">Nothing is out on loan right now.</td>
+        </tr>
+        </tbody>
+    </table>
+</main>
+<footer th:replace="~{fragments/layout :: foot}"></footer>
+</body>
+</html>

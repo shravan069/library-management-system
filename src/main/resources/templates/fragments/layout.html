@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:fragment="head(title)">
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title th:text="${title} + ' · City Library'">City Library</title>
+    <link rel="stylesheet" th:href="@{/style.css}"/>
+</head>
+<body>
+
+<header th:fragment="nav(active)" class="topbar">
+    <a class="brand" th:href="@{/}">City Library <span class="tag">LMS</span></a>
+    <nav>
+        <a th:href="@{/books}" th:classappend="${active == 'books'} ? 'active'">Catalogue</a>
+        <a th:href="@{/members}" th:classappend="${active == 'members'} ? 'active'">Members</a>
+        <a th:href="@{/loans}" th:classappend="${active == 'loans'} ? 'active'">On loan</a>
+        <a th:href="@{/overdue}" th:classappend="${active == 'overdue'} ? 'active'">Overdue</a>
+        <a th:href="@{/history}" th:classappend="${active == 'history'} ? 'active'">History</a>
+    </nav>
+</header>
+
+<div th:fragment="flash" class="flashwrap">
+    <div class="flash ok" th:if="${message}" th:text="${message}">Saved.</div>
+    <div class="flash bad" th:if="${error}" th:text="${error}">Something went wrong.</div>
+</div>
+
+<footer th:fragment="foot" class="foot">
+    City Library Management System · Spring Boot + Thymeleaf + H2
+</footer>
+
+</body>
+</html>

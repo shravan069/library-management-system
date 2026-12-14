@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments/layout :: head('History')}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav('history')}"></header>
+<main>
+    <div th:replace="~{fragments/layout :: flash}"></div>
+    <div class="pagehead">
+        <div>
+            <h1>Borrowing history</h1>
+            <p class="muted"><span th:text="${loans.size()}">0</span> loans recorded</p>
+        </div>
+    </div>
+
+    <form class="filters" method="get" th:action="@{/history}">
+        <select name="memberId">
+            <option value="">All members</option>
+            <option th:each="m : ${members}" th:value="${m.id}" th:text="${m.name}"
+                    th:selected="${selectedMember != null and selectedMember == m.id}">Member</option>
+        </select>
+        <button class="btn" type="submit">Filter</button>
+        <a class="btn ghost" th:href="@{/history}">Reset</a>
+    </form>
+
+    <table class="table">
+        <thead>
+        <tr><th>Title</th><th>Member</th><th>Issued</th><th>Due</th><th>Returned</th><th class="right">Fine</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+        <tr th:each="loan : ${loans}" th:classappend="${loan.overdue} ? 'row-warn'">
+            <td th:text="${loan.book.title}">Title</td>
+            <td th:text="${loan.member.name}">Member</td>
+            <td th:text="${loan.issuedOn}">2026-01-01</td>
+            <td th:text="${loan.dueOn}">2026-01-15</td>
+            <td th:text="${loan.returnedOn != null ? loan.returnedOn : '—'}">—</td>
+            <td class="right" th:text="${loan.fineAmount > 0 ? 'Rs ' + loan.fineAmount : '—'}">—</td>
+            <td>
+                <span class="badge ok" th:if="${loan.returned}">Returned</span>
+                <span class="badge bad" th:if="${!loan.returned and loan.overdue}">Overdue</span>
+                <span class="badge" th:if="${!loan.returned and !loan.overdue}">On loan</span>
+            </td>
+        </tr>
+        <tr th:if="${loans.isEmpty()}">
+            <td colspan="7" class="muted">No loans recorded yet.</td>
+        </tr>
+        </tbody>
+    </table>
+</main>
+<footer th:replace="~{fragments/layout :: foot}"></footer>
+</body>
+</html>

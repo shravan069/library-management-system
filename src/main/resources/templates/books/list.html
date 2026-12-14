@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head th:replace="~{fragments/layout :: head('Catalogue')}"></head>
+<body>
+<header th:replace="~{fragments/layout :: nav('books')}"></header>
+<main>
+    <div th:replace="~{fragments/layout :: flash}"></div>
+
+    <div class="pagehead">
+        <div>
+            <h1>Catalogue</h1>
+            <p class="muted">
+                <span th:text="${resultCount}">0</span> of
+                <span th:text="${totalTitles}">0</span> titles match
+            </p>
+        </div>
+        <a class="btn primary" th:href="@{/books/new}">Add a title</a>
+    </div>
+
+    <form class="filters" method="get" th:action="@{/books}">
+        <input type="search" name="q" th:value="${q}" placeholder="Search title, author or code"/>
+        <select name="kind">
+            <option value="">All shelves</option>
+            <option th:each="k : ${kinds}" th:value="${k}" th:text="${k.label}"
+                    th:selected="${kind != null and kind.name() == k.name()}">Book</option>
+        </select>
+        <select name="category">
+            <option value="">All categories</option>
+            <option th:each="c : ${categories}" th:value="${c}" th:text="${c}"
+                    th:selected="${c == category}">Category</option>
+        </select>
+        <button class="btn" type="submit">Search</button>
+        <a class="btn ghost" th:href="@{/books}">Reset</a>
+    </form>
+
+    <table class="table">
+        <thead>
+        <tr>
+            <th>Code</th><th>Title</th><th>Author</th><th>Category</th><th>Shelf</th><th class="right">Copies</th><th></th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr th:each="book : ${books}">
+            <td class="mono" th:text="${book.catalogCode}">BK-0001</td>
+            <td><a th:href="@{/books/{id}(id=${book.id})}" th:text="${book.title}">Title</a></td>
+            <td th:text="${book.author}">Author</td>
+            <td><span class="pill" th:text="${book.category}">Category</span></td>
+            <td><span class="kind" th:text="${book.kind.label}">Book</span></td>
+            <td class="right">
+                <span th:classappend="${book.availableCopies > 0} ? 'ok-text' : 'bad-text'"
+                      th:text="${book.availableCopies} + ' / ' + ${book.totalCopies}">2 / 3</span>
+            </td>
+            <td class="right"><a class="btn small" th:href="@{/books/{id}(id=${book.id})}">Open</a></td>
+        </tr>
+        <tr th:if="${books.isEmpty()}">
+            <td colspan="7" class="muted">No titles match that search.</td>
+        </tr>
+        </tbody>
+    </table>
+
+    <div class="pager" th:if="${totalPages > 1}">
+        <a class="btn small" th:if="${page > 0}"
+           th:href="@{/books(q=${q}, kind=${kind}, category=${category}, page=${page - 1})}">Previous</a>
+        <span class="muted">Page <span th:text="${page + 1}">1</span> of <span th:text="${totalPages}">1</span></span>
+        <a class="btn small" th:if="${page + 1 < totalPages}"
+           th:href="@{/books(q=${q}, kind=${kind}, category=${category}, page=${page + 1})}">Next</a>
+    </div>
+</main>
+<footer th:replace="~{fragments/layout :: foot}"></footer>
+</body>
+</html>
