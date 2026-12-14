@@ -28,6 +28,13 @@ java -jar target/library-management-system-1.0.0.jar
 ./mvnw spring-boot:run -Dspring-boot.run.arguments=--server.port=9090   # different port
 ```
 
+With Docker (the image is a two-stage build: Maven compiles, a JRE image runs the jar):
+
+```bash
+docker build -t library-management-system .
+docker run -p 8080:8080 library-management-system
+```
+
 ## Screens
 
 | Dashboard | Catalogue |
@@ -143,11 +150,31 @@ git. Delete the `data/` folder to start from a clean seed. `target/` and `data/`
 Useful properties in `src/main/resources/application.properties`:
 
 ```properties
-server.port=8080
+server.port=${PORT:8080}
 spring.datasource.url=jdbc:h2:file:./data/librarydb;DB_CLOSE_ON_EXIT=FALSE
 library.loan.days=14
 library.fine.per-day=5
 ```
+
+The port comes from the `PORT` environment variable when it is set (hosting platforms set it), and falls
+back to 8080 locally.
+
+## Deploy
+
+The repo ships a `Dockerfile`, so any container host can run it without extra setup. On a free
+[Render](https://render.com) web service:
+
+1. New -> Web Service -> **Public Git repository**, paste `https://github.com/shravan069/library-management-system`.
+2. Render detects the `Dockerfile`; pick the **Free** instance type and create the service.
+
+Two things to know about the free instance, both by design of a free plan rather than the app:
+
+- It spins down after 15 minutes idle, so the first visit after a quiet spell takes about a minute.
+- The filesystem is ephemeral, so the H2 database is rebuilt and reseeded on every restart or deploy.
+  That is fine for a demo; a real deployment would point `spring.datasource.url` at a managed database.
+
+The container sets `SPRING_H2_CONSOLE_ENABLED=false` so the unauthenticated H2 console is not exposed on a
+public URL, and caps the JVM at `-Xmx256m` to fit a 512 MB instance.
 
 ## Verified behaviour
 
