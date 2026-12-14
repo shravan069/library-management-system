@@ -1,0 +1,672 @@
+# City Library seed catalogue
+# format: title|author|category|kind
+# kind: BOOK, ACADEMIC, MANGA, MANHWA
+The God of Small Things|Arundhati Roy|Literary Fiction|BOOK
+The Ministry of Utmost Happiness|Arundhati Roy|Literary Fiction|BOOK
+Midnight's Children|Salman Rushdie|Literary Fiction|BOOK
+The Satanic Verses|Salman Rushdie|Literary Fiction|BOOK
+Haroun and the Sea of Stories|Salman Rushdie|Fantasy|BOOK
+The White Tiger|Aravind Adiga|Literary Fiction|BOOK
+Last Man in Tower|Aravind Adiga|Literary Fiction|BOOK
+Selection Day|Aravind Adiga|Literary Fiction|BOOK
+The Palace of Illusions|Chitra Banerjee Divakaruni|Mythology|BOOK
+The Mistress of Spices|Chitra Banerjee Divakaruni|Literary Fiction|BOOK
+Train to Pakistan|Khushwant Singh|Historical Fiction|BOOK
+I Shall Not Hear the Nightingale|Khushwant Singh|Historical Fiction|BOOK
+Godaan|Munshi Premchand|Classic|BOOK
+Gaban|Munshi Premchand|Classic|BOOK
+Gitanjali|Rabindranath Tagore|Poetry|BOOK
+The Home and the World|Rabindranath Tagore|Classic|BOOK
+The Guide|R.K. Narayan|Classic|BOOK
+Malgudi Days|R.K. Narayan|Short Stories|BOOK
+Swami and Friends|R.K. Narayan|Classic|BOOK
+The Namesake|Jhumpa Lahiri|Literary Fiction|BOOK
+Interpreter of Maladies|Jhumpa Lahiri|Short Stories|BOOK
+The Lowland|Jhumpa Lahiri|Literary Fiction|BOOK
+A Suitable Boy|Vikram Seth|Literary Fiction|BOOK
+The Golden Gate|Vikram Seth|Poetry|BOOK
+The Shadow Lines|Amitav Ghosh|Literary Fiction|BOOK
+Sea of Poppies|Amitav Ghosh|Historical Fiction|BOOK
+River of Smoke|Amitav Ghosh|Historical Fiction|BOOK
+Flood of Fire|Amitav Ghosh|Historical Fiction|BOOK
+The Glass Palace|Amitav Ghosh|Historical Fiction|BOOK
+The Hungry Tide|Amitav Ghosh|Literary Fiction|BOOK
+Gun Island|Amitav Ghosh|Literary Fiction|BOOK
+Five Point Someone|Chetan Bhagat|Popular Fiction|BOOK
+One Night @ the Call Center|Chetan Bhagat|Popular Fiction|BOOK
+The 3 Mistakes of My Life|Chetan Bhagat|Popular Fiction|BOOK
+2 States|Chetan Bhagat|Popular Fiction|BOOK
+Revolution 2020|Chetan Bhagat|Popular Fiction|BOOK
+Half Girlfriend|Chetan Bhagat|Popular Fiction|BOOK
+One Indian Girl|Chetan Bhagat|Popular Fiction|BOOK
+The Immortals of Meluha|Amish Tripathi|Mythology|BOOK
+The Secret of the Nagas|Amish Tripathi|Mythology|BOOK
+The Oath of the Vayuputras|Amish Tripathi|Mythology|BOOK
+Sita: Warrior of Mithila|Amish Tripathi|Mythology|BOOK
+Raavan: Enemy of Aryavarta|Amish Tripathi|Mythology|BOOK
+The Rozabal Line|Ashwin Sanghi|Thriller|BOOK
+Chanakya's Chant|Ashwin Sanghi|Thriller|BOOK
+The Krishna Key|Ashwin Sanghi|Thriller|BOOK
+Sacred Games|Vikram Chandra|Thriller|BOOK
+Love and Longing in Bombay|Vikram Chandra|Short Stories|BOOK
+English, August|Upamanyu Chatterjee|Literary Fiction|BOOK
+The Great Indian Novel|Shashi Tharoor|Satire|BOOK
+An Era of Darkness|Shashi Tharoor|History|BOOK
+Why I Am a Hindu|Shashi Tharoor|Non-fiction|BOOK
+The Paradoxical Prime Minister|Shashi Tharoor|Non-fiction|BOOK
+Serious Men|Manu Joseph|Literary Fiction|BOOK
+The Illicit Happiness of Other People|Manu Joseph|Literary Fiction|BOOK
+Em and the Big Hoom|Jerry Pinto|Literary Fiction|BOOK
+Ghachar Ghochar|Vivek Shanbhag|Literary Fiction|BOOK
+The Legend of Lakshmi Prasad|Twinkle Khanna|Short Stories|BOOK
+Pyjamas Are Forgiving|Twinkle Khanna|Popular Fiction|BOOK
+Wings of Fire|A.P.J. Abdul Kalam|Biography|BOOK
+Ignited Minds|A.P.J. Abdul Kalam|Non-fiction|BOOK
+India 2020|A.P.J. Abdul Kalam|Non-fiction|BOOK
+My Journey: Transforming Dreams into Actions|A.P.J. Abdul Kalam|Memoir|BOOK
+The Story of My Experiments with Truth|Mahatma Gandhi|Biography|BOOK
+The Discovery of India|Jawaharlal Nehru|History|BOOK
+Glimpses of World History|Jawaharlal Nehru|History|BOOK
+Playing It My Way|Sachin Tendulkar|Biography|BOOK
+The Race of My Life|Milkha Singh|Biography|BOOK
+India's Most Fearless|Shiv Aroor|Non-fiction|BOOK
+The Zoya Factor|Anuja Chauhan|Popular Fiction|BOOK
+Battle for Bittora|Anuja Chauhan|Popular Fiction|BOOK
+Those Pricey Thakur Girls|Anuja Chauhan|Popular Fiction|BOOK
+The House That BJ Built|Anuja Chauhan|Popular Fiction|BOOK
+A Burning|Megha Majumdar|Literary Fiction|BOOK
+The Death of Vishnu|Manil Suri|Literary Fiction|BOOK
+The Age of Shiva|Manil Suri|Literary Fiction|BOOK
+The City of Devi|Manil Suri|Literary Fiction|BOOK
+The Adivasi Will Not Dance|Hansda Sowvendra Shekhar|Short Stories|BOOK
+The Mysterious Ailment of Rupi Baskey|Hansda Sowvendra Shekhar|Literary Fiction|BOOK
+Latitudes of Longing|Shubhangi Swarup|Literary Fiction|BOOK
+The Far Field|Madhuri Vijay|Literary Fiction|BOOK
+Djinn Patrol on the Purple Line|Deepa Anappara|Literary Fiction|BOOK
+The House of Blue Mangoes|David Davidar|Literary Fiction|BOOK
+The Solitude of Emperors|David Davidar|Literary Fiction|BOOK
+Chowringhee|Sankar|Classic|BOOK
+Aarachaar|K.R. Meera|Literary Fiction|BOOK
+Hangwoman|K.R. Meera|Literary Fiction|BOOK
+The Poison of Love|K.R. Meera|Literary Fiction|BOOK
+Randamoozham|M.T. Vasudevan Nair|Literary Fiction|BOOK
+Naalukettu|M.T. Vasudevan Nair|Classic|BOOK
+Khasakkinte Itihasam|O.V. Vijayan|Classic|BOOK
+Ponniyin Selvan|Kalki Krishnamurthy|Historical Fiction|BOOK
+Sivagamiyin Sabatham|Kalki Krishnamurthy|Historical Fiction|BOOK
+Parthiban Kanavu|Kalki Krishnamurthy|Historical Fiction|BOOK
+Kadal Pura|Sandilyan|Historical Fiction|BOOK
+Yavana Rani|Sandilyan|Historical Fiction|BOOK
+Mahabharata|Vyasa|Mythology|BOOK
+Ramayana|Valmiki|Mythology|BOOK
+Panchatantra|Vishnu Sharma|Classic|BOOK
+Thirukkural|Thiruvalluvar|Poetry|BOOK
+Bhagavad Gita|Vyasa|Mythology|BOOK
+The Alchemist|Paulo Coelho|Popular Fiction|BOOK
+Eleven Minutes|Paulo Coelho|Popular Fiction|BOOK
+The Pilgrimage|Paulo Coelho|Non-fiction|BOOK
+Brida|Paulo Coelho|Popular Fiction|BOOK
+Veronika Decides to Die|Paulo Coelho|Popular Fiction|BOOK
+The Zahir|Paulo Coelho|Popular Fiction|BOOK
+Harry Potter and the Philosopher's Stone|J.K. Rowling|Fantasy|BOOK
+Harry Potter and the Chamber of Secrets|J.K. Rowling|Fantasy|BOOK
+Harry Potter and the Prisoner of Azkaban|J.K. Rowling|Fantasy|BOOK
+Harry Potter and the Goblet of Fire|J.K. Rowling|Fantasy|BOOK
+Harry Potter and the Order of the Phoenix|J.K. Rowling|Fantasy|BOOK
+Harry Potter and the Half-Blood Prince|J.K. Rowling|Fantasy|BOOK
+Harry Potter and the Deathly Hallows|J.K. Rowling|Fantasy|BOOK
+The Casual Vacancy|J.K. Rowling|Literary Fiction|BOOK
+The Cuckoo's Calling|Robert Galbraith|Mystery|BOOK
+The Silkworm|Robert Galbraith|Mystery|BOOK
+Career of Evil|Robert Galbraith|Mystery|BOOK
+The Hobbit|J.R.R. Tolkien|Fantasy|BOOK
+The Fellowship of the Ring|J.R.R. Tolkien|Fantasy|BOOK
+The Two Towers|J.R.R. Tolkien|Fantasy|BOOK
+The Return of the King|J.R.R. Tolkien|Fantasy|BOOK
+The Silmarillion|J.R.R. Tolkien|Fantasy|BOOK
+A Game of Thrones|George R.R. Martin|Fantasy|BOOK
+A Clash of Kings|George R.R. Martin|Fantasy|BOOK
+A Storm of Swords|George R.R. Martin|Fantasy|BOOK
+A Feast for Crows|George R.R. Martin|Fantasy|BOOK
+A Dance with Dragons|George R.R. Martin|Fantasy|BOOK
+The Name of the Wind|Patrick Rothfuss|Fantasy|BOOK
+The Wise Man's Fear|Patrick Rothfuss|Fantasy|BOOK
+Mistborn: The Final Empire|Brandon Sanderson|Fantasy|BOOK
+The Well of Ascension|Brandon Sanderson|Fantasy|BOOK
+The Hero of Ages|Brandon Sanderson|Fantasy|BOOK
+The Way of Kings|Brandon Sanderson|Fantasy|BOOK
+Words of Radiance|Brandon Sanderson|Fantasy|BOOK
+Oathbringer|Brandon Sanderson|Fantasy|BOOK
+Rhythm of War|Brandon Sanderson|Fantasy|BOOK
+The Eye of the World|Robert Jordan|Fantasy|BOOK
+The Great Hunt|Robert Jordan|Fantasy|BOOK
+The Dragon Reborn|Robert Jordan|Fantasy|BOOK
+American Gods|Neil Gaiman|Fantasy|BOOK
+Neverwhere|Neil Gaiman|Fantasy|BOOK
+Stardust|Neil Gaiman|Fantasy|BOOK
+Coraline|Neil Gaiman|Fantasy|BOOK
+The Ocean at the End of the Lane|Neil Gaiman|Fantasy|BOOK
+Good Omens|Terry Pratchett & Neil Gaiman|Fantasy|BOOK
+The Colour of Magic|Terry Pratchett|Fantasy|BOOK
+Mort|Terry Pratchett|Fantasy|BOOK
+Guards! Guards!|Terry Pratchett|Fantasy|BOOK
+Small Gods|Terry Pratchett|Fantasy|BOOK
+Dune|Frank Herbert|Science Fiction|BOOK
+Dune Messiah|Frank Herbert|Science Fiction|BOOK
+Children of Dune|Frank Herbert|Science Fiction|BOOK
+Foundation|Isaac Asimov|Science Fiction|BOOK
+Foundation and Empire|Isaac Asimov|Science Fiction|BOOK
+Second Foundation|Isaac Asimov|Science Fiction|BOOK
+I, Robot|Isaac Asimov|Science Fiction|BOOK
+The Caves of Steel|Isaac Asimov|Science Fiction|BOOK
+Ender's Game|Orson Scott Card|Science Fiction|BOOK
+Speaker for the Dead|Orson Scott Card|Science Fiction|BOOK
+Neuromancer|William Gibson|Science Fiction|BOOK
+Snow Crash|Neal Stephenson|Science Fiction|BOOK
+Cryptonomicon|Neal Stephenson|Science Fiction|BOOK
+The Martian|Andy Weir|Science Fiction|BOOK
+Project Hail Mary|Andy Weir|Science Fiction|BOOK
+Artemis|Andy Weir|Science Fiction|BOOK
+Ready Player One|Ernest Cline|Science Fiction|BOOK
+The Left Hand of Darkness|Ursula K. Le Guin|Science Fiction|BOOK
+The Dispossessed|Ursula K. Le Guin|Science Fiction|BOOK
+A Wizard of Earthsea|Ursula K. Le Guin|Fantasy|BOOK
+The Tombs of Atuan|Ursula K. Le Guin|Fantasy|BOOK
+The Farthest Shore|Ursula K. Le Guin|Fantasy|BOOK
+Fahrenheit 451|Ray Bradbury|Science Fiction|BOOK
+The Martian Chronicles|Ray Bradbury|Science Fiction|BOOK
+1984|George Orwell|Science Fiction|BOOK
+Animal Farm|George Orwell|Satire|BOOK
+Brave New World|Aldous Huxley|Science Fiction|BOOK
+A Clockwork Orange|Anthony Burgess|Science Fiction|BOOK
+The Handmaid's Tale|Margaret Atwood|Science Fiction|BOOK
+Oryx and Crake|Margaret Atwood|Science Fiction|BOOK
+The Road|Cormac McCarthy|Literary Fiction|BOOK
+Blood Meridian|Cormac McCarthy|Literary Fiction|BOOK
+No Country for Old Men|Cormac McCarthy|Thriller|BOOK
+To Kill a Mockingbird|Harper Lee|Classic|BOOK
+The Great Gatsby|F. Scott Fitzgerald|Classic|BOOK
+Tender Is the Night|F. Scott Fitzgerald|Classic|BOOK
+Of Mice and Men|John Steinbeck|Classic|BOOK
+The Grapes of Wrath|John Steinbeck|Classic|BOOK
+East of Eden|John Steinbeck|Classic|BOOK
+The Old Man and the Sea|Ernest Hemingway|Classic|BOOK
+A Farewell to Arms|Ernest Hemingway|Classic|BOOK
+For Whom the Bell Tolls|Ernest Hemingway|Classic|BOOK
+The Sun Also Rises|Ernest Hemingway|Classic|BOOK
+Pride and Prejudice|Jane Austen|Classic|BOOK
+Sense and Sensibility|Jane Austen|Classic|BOOK
+Emma|Jane Austen|Classic|BOOK
+Persuasion|Jane Austen|Classic|BOOK
+Jane Eyre|Charlotte Bronte|Classic|BOOK
+Wuthering Heights|Emily Bronte|Classic|BOOK
+Great Expectations|Charles Dickens|Classic|BOOK
+A Tale of Two Cities|Charles Dickens|Classic|BOOK
+Oliver Twist|Charles Dickens|Classic|BOOK
+David Copperfield|Charles Dickens|Classic|BOOK
+A Christmas Carol|Charles Dickens|Classic|BOOK
+Moby-Dick|Herman Melville|Classic|BOOK
+The Adventures of Huckleberry Finn|Mark Twain|Classic|BOOK
+The Adventures of Tom Sawyer|Mark Twain|Classic|BOOK
+Crime and Punishment|Fyodor Dostoevsky|Classic|BOOK
+The Brothers Karamazov|Fyodor Dostoevsky|Classic|BOOK
+The Idiot|Fyodor Dostoevsky|Classic|BOOK
+War and Peace|Leo Tolstoy|Classic|BOOK
+Anna Karenina|Leo Tolstoy|Classic|BOOK
+The Death of Ivan Ilyich|Leo Tolstoy|Classic|BOOK
+Don Quixote|Miguel de Cervantes|Classic|BOOK
+Les Miserables|Victor Hugo|Classic|BOOK
+The Count of Monte Cristo|Alexandre Dumas|Classic|BOOK
+The Three Musketeers|Alexandre Dumas|Classic|BOOK
+Madame Bovary|Gustave Flaubert|Classic|BOOK
+The Stranger|Albert Camus|Classic|BOOK
+The Plague|Albert Camus|Classic|BOOK
+The Trial|Franz Kafka|Classic|BOOK
+The Metamorphosis|Franz Kafka|Classic|BOOK
+One Hundred Years of Solitude|Gabriel Garcia Marquez|Literary Fiction|BOOK
+Love in the Time of Cholera|Gabriel Garcia Marquez|Literary Fiction|BOOK
+Chronicle of a Death Foretold|Gabriel Garcia Marquez|Literary Fiction|BOOK
+The House of the Spirits|Isabel Allende|Literary Fiction|BOOK
+Siddhartha|Hermann Hesse|Classic|BOOK
+Steppenwolf|Hermann Hesse|Classic|BOOK
+The Catcher in the Rye|J.D. Salinger|Classic|BOOK
+Lord of the Flies|William Golding|Classic|BOOK
+The Picture of Dorian Gray|Oscar Wilde|Classic|BOOK
+Frankenstein|Mary Shelley|Classic|BOOK
+Dracula|Bram Stoker|Classic|BOOK
+The Strange Case of Dr Jekyll and Mr Hyde|Robert Louis Stevenson|Classic|BOOK
+Treasure Island|Robert Louis Stevenson|Adventure|BOOK
+Twenty Thousand Leagues Under the Sea|Jules Verne|Adventure|BOOK
+Around the World in Eighty Days|Jules Verne|Adventure|BOOK
+Journey to the Center of the Earth|Jules Verne|Adventure|BOOK
+The Time Machine|H.G. Wells|Science Fiction|BOOK
+The War of the Worlds|H.G. Wells|Science Fiction|BOOK
+The Invisible Man|H.G. Wells|Science Fiction|BOOK
+The Little Prince|Antoine de Saint-Exupery|Classic|BOOK
+The Kite Runner|Khaled Hosseini|Literary Fiction|BOOK
+A Thousand Splendid Suns|Khaled Hosseini|Literary Fiction|BOOK
+And the Mountains Echoed|Khaled Hosseini|Literary Fiction|BOOK
+Life of Pi|Yann Martel|Adventure|BOOK
+The Book Thief|Markus Zusak|Historical Fiction|BOOK
+All the Light We Cannot See|Anthony Doerr|Historical Fiction|BOOK
+The Nightingale|Kristin Hannah|Historical Fiction|BOOK
+Gone Girl|Gillian Flynn|Thriller|BOOK
+Sharp Objects|Gillian Flynn|Thriller|BOOK
+The Girl on the Train|Paula Hawkins|Thriller|BOOK
+The Da Vinci Code|Dan Brown|Thriller|BOOK
+Angels & Demons|Dan Brown|Thriller|BOOK
+The Lost Symbol|Dan Brown|Thriller|BOOK
+Inferno|Dan Brown|Thriller|BOOK
+Origin|Dan Brown|Thriller|BOOK
+Digital Fortress|Dan Brown|Thriller|BOOK
+Deception Point|Dan Brown|Thriller|BOOK
+The Silence of the Lambs|Thomas Harris|Thriller|BOOK
+Red Dragon|Thomas Harris|Thriller|BOOK
+The Girl with the Dragon Tattoo|Stieg Larsson|Mystery|BOOK
+The Girl Who Played with Fire|Stieg Larsson|Mystery|BOOK
+The Girl Who Kicked the Hornets' Nest|Stieg Larsson|Mystery|BOOK
+Murder on the Orient Express|Agatha Christie|Mystery|BOOK
+And Then There Were None|Agatha Christie|Mystery|BOOK
+The Murder of Roger Ackroyd|Agatha Christie|Mystery|BOOK
+Death on the Nile|Agatha Christie|Mystery|BOOK
+The ABC Murders|Agatha Christie|Mystery|BOOK
+The Hound of the Baskervilles|Arthur Conan Doyle|Mystery|BOOK
+A Study in Scarlet|Arthur Conan Doyle|Mystery|BOOK
+The Adventures of Sherlock Holmes|Arthur Conan Doyle|Mystery|BOOK
+The Sign of Four|Arthur Conan Doyle|Mystery|BOOK
+The Big Sleep|Raymond Chandler|Mystery|BOOK
+The Maltese Falcon|Dashiell Hammett|Mystery|BOOK
+The Name of the Rose|Umberto Eco|Mystery|BOOK
+Shogun|James Clavell|Historical Fiction|BOOK
+The Pillars of the Earth|Ken Follett|Historical Fiction|BOOK
+The Shining|Stephen King|Horror|BOOK
+It|Stephen King|Horror|BOOK
+Carrie|Stephen King|Horror|BOOK
+The Stand|Stephen King|Horror|BOOK
+Misery|Stephen King|Horror|BOOK
+The Green Mile|Stephen King|Horror|BOOK
+11/22/63|Stephen King|Science Fiction|BOOK
+Doctor Sleep|Stephen King|Horror|BOOK
+The Song of Achilles|Madeline Miller|Fantasy|BOOK
+Circe|Madeline Miller|Fantasy|BOOK
+The Seven Husbands of Evelyn Hugo|Taylor Jenkins Reid|Popular Fiction|BOOK
+Daisy Jones & The Six|Taylor Jenkins Reid|Popular Fiction|BOOK
+Eleanor Oliphant Is Completely Fine|Gail Honeyman|Popular Fiction|BOOK
+Normal People|Sally Rooney|Literary Fiction|BOOK
+Conversations with Friends|Sally Rooney|Literary Fiction|BOOK
+Where the Crawdads Sing|Delia Owens|Popular Fiction|BOOK
+The Midnight Library|Matt Haig|Popular Fiction|BOOK
+The Humans|Matt Haig|Popular Fiction|BOOK
+A Man Called Ove|Fredrik Backman|Popular Fiction|BOOK
+Beartown|Fredrik Backman|Popular Fiction|BOOK
+Anxious People|Fredrik Backman|Popular Fiction|BOOK
+Educated|Tara Westover|Memoir|BOOK
+Becoming|Michelle Obama|Memoir|BOOK
+Long Walk to Freedom|Nelson Mandela|Biography|BOOK
+Steve Jobs|Walter Isaacson|Biography|BOOK
+Elon Musk|Walter Isaacson|Biography|BOOK
+Leonardo da Vinci|Walter Isaacson|Biography|BOOK
+The Innovators|Walter Isaacson|Non-fiction|BOOK
+Einstein: His Life and Universe|Walter Isaacson|Biography|BOOK
+The Code Breaker|Walter Isaacson|Science|BOOK
+Shoe Dog|Phil Knight|Memoir|BOOK
+Born a Crime|Trevor Noah|Memoir|BOOK
+When Breath Becomes Air|Paul Kalanithi|Memoir|BOOK
+Man's Search for Meaning|Viktor E. Frankl|Non-fiction|BOOK
+Thinking, Fast and Slow|Daniel Kahneman|Non-fiction|BOOK
+Sapiens|Yuval Noah Harari|History|BOOK
+Homo Deus|Yuval Noah Harari|History|BOOK
+21 Lessons for the 21st Century|Yuval Noah Harari|Non-fiction|BOOK
+Guns, Germs, and Steel|Jared Diamond|History|BOOK
+A Brief History of Time|Stephen Hawking|Science|BOOK
+The Grand Design|Stephen Hawking|Science|BOOK
+Cosmos|Carl Sagan|Science|BOOK
+The Demon-Haunted World|Carl Sagan|Science|BOOK
+Pale Blue Dot|Carl Sagan|Science|BOOK
+A Short History of Nearly Everything|Bill Bryson|Science|BOOK
+The Selfish Gene|Richard Dawkins|Science|BOOK
+The God Delusion|Richard Dawkins|Non-fiction|BOOK
+The Blind Watchmaker|Richard Dawkins|Science|BOOK
+Silent Spring|Rachel Carson|Science|BOOK
+The Sixth Extinction|Elizabeth Kolbert|Science|BOOK
+The Immortal Life of Henrietta Lacks|Rebecca Skloot|Science|BOOK
+Zero to One|Peter Thiel|Business|BOOK
+The Lean Startup|Eric Ries|Business|BOOK
+Rich Dad Poor Dad|Robert T. Kiyosaki|Business|BOOK
+Think and Grow Rich|Napoleon Hill|Business|BOOK
+How to Win Friends and Influence People|Dale Carnegie|Self Help|BOOK
+The 7 Habits of Highly Effective People|Stephen R. Covey|Self Help|BOOK
+Atomic Habits|James Clear|Self Help|BOOK
+Deep Work|Cal Newport|Self Help|BOOK
+So Good They Can't Ignore You|Cal Newport|Self Help|BOOK
+Digital Minimalism|Cal Newport|Self Help|BOOK
+Ikigai|Hector Garcia & Francesc Miralles|Self Help|BOOK
+The Subtle Art of Not Giving a F*ck|Mark Manson|Self Help|BOOK
+The Power of Now|Eckhart Tolle|Self Help|BOOK
+The Monk Who Sold His Ferrari|Robin Sharma|Self Help|BOOK
+The 5 AM Club|Robin Sharma|Self Help|BOOK
+Who Moved My Cheese?|Spencer Johnson|Self Help|BOOK
+Outliers|Malcolm Gladwell|Non-fiction|BOOK
+The Tipping Point|Malcolm Gladwell|Non-fiction|BOOK
+Blink|Malcolm Gladwell|Non-fiction|BOOK
+Talking to Strangers|Malcolm Gladwell|Non-fiction|BOOK
+David and Goliath|Malcolm Gladwell|Non-fiction|BOOK
+Freakonomics|Steven D. Levitt & Stephen J. Dubner|Non-fiction|BOOK
+The Psychology of Money|Morgan Housel|Business|BOOK
+The Intelligent Investor|Benjamin Graham|Business|BOOK
+The Warren Buffett Way|Robert G. Hagstrom|Business|BOOK
+A Random Walk Down Wall Street|Burton G. Malkiel|Business|BOOK
+The Little Book of Common Sense Investing|John C. Bogle|Business|BOOK
+Good to Great|Jim Collins|Business|BOOK
+Built to Last|Jim Collins & Jerry I. Porras|Business|BOOK
+Start with Why|Simon Sinek|Business|BOOK
+The Innovator's Dilemma|Clayton M. Christensen|Business|BOOK
+The Art of War|Sun Tzu|Philosophy|BOOK
+Meditations|Marcus Aurelius|Philosophy|BOOK
+The Republic|Plato|Philosophy|BOOK
+Nicomachean Ethics|Aristotle|Philosophy|BOOK
+Beyond Good and Evil|Friedrich Nietzsche|Philosophy|BOOK
+Thus Spoke Zarathustra|Friedrich Nietzsche|Philosophy|BOOK
+The Wealth of Nations|Adam Smith|Economics|BOOK
+Das Kapital|Karl Marx|Economics|BOOK
+The Communist Manifesto|Karl Marx & Friedrich Engels|Economics|BOOK
+A Room of One's Own|Virginia Woolf|Non-fiction|BOOK
+The Second Sex|Simone de Beauvoir|Non-fiction|BOOK
+Orientalism|Edward W. Said|Non-fiction|BOOK
+Fundamentals of Physics|David Halliday, Robert Resnick & Jearl Walker|Physics|ACADEMIC
+University Physics|Hugh D. Young & Roger A. Freedman|Physics|ACADEMIC
+Introduction to Electrodynamics|David J. Griffiths|Physics|ACADEMIC
+Introduction to Quantum Mechanics|David J. Griffiths|Physics|ACADEMIC
+Classical Mechanics|Herbert Goldstein|Physics|ACADEMIC
+The Feynman Lectures on Physics, Volume I|Richard P. Feynman|Physics|ACADEMIC
+The Feynman Lectures on Physics, Volume II|Richard P. Feynman|Physics|ACADEMIC
+The Feynman Lectures on Physics, Volume III|Richard P. Feynman|Physics|ACADEMIC
+Concepts of Modern Physics|Arthur Beiser|Physics|ACADEMIC
+Modern Physics|Kenneth S. Krane|Physics|ACADEMIC
+Statistical Mechanics|R.K. Pathria|Physics|ACADEMIC
+Introduction to Solid State Physics|Charles Kittel|Physics|ACADEMIC
+Solid State Physics|Neil W. Ashcroft & N. David Mermin|Physics|ACADEMIC
+Optics|Eugene Hecht|Physics|ACADEMIC
+Physics for Scientists and Engineers|Raymond A. Serway & John W. Jewett|Physics|ACADEMIC
+Problems in General Physics|I.E. Irodov|Physics|ACADEMIC
+NCERT Physics Class 11|NCERT|Physics|ACADEMIC
+NCERT Physics Class 12|NCERT|Physics|ACADEMIC
+Organic Chemistry|Paula Yurkanis Bruice|Chemistry|ACADEMIC
+Organic Chemistry|Francis A. Carey & Robert M. Giuliano|Chemistry|ACADEMIC
+Inorganic Chemistry|Gary L. Miessler & Paul J. Fischer|Chemistry|ACADEMIC
+Physical Chemistry|Peter Atkins & Julio de Paula|Chemistry|ACADEMIC
+Elements of Physical Chemistry|Peter Atkins & Julio de Paula|Chemistry|ACADEMIC
+Advanced Organic Chemistry|Jerry March|Chemistry|ACADEMIC
+Chemistry: The Central Science|Theodore L. Brown, H. Eugene LeMay & Bruce E. Bursten|Chemistry|ACADEMIC
+NCERT Chemistry Class 11|NCERT|Chemistry|ACADEMIC
+NCERT Chemistry Class 12|NCERT|Chemistry|ACADEMIC
+Concise Inorganic Chemistry|J.D. Lee|Chemistry|ACADEMIC
+Analytical Chemistry|Gary D. Christian|Chemistry|ACADEMIC
+Organic Chemistry as a Second Language|David R. Klein|Chemistry|ACADEMIC
+Biochemistry|Jeremy M. Berg, John L. Tymoczko & Lubert Stryer|Chemistry|ACADEMIC
+Calculus|James Stewart|Mathematics|ACADEMIC
+Thomas' Calculus|George B. Thomas|Mathematics|ACADEMIC
+Linear Algebra and Its Applications|David C. Lay|Mathematics|ACADEMIC
+Introduction to Linear Algebra|Gilbert Strang|Mathematics|ACADEMIC
+Abstract Algebra|David S. Dummit & Richard M. Foote|Mathematics|ACADEMIC
+Contemporary Abstract Algebra|Joseph A. Gallian|Mathematics|ACADEMIC
+Principles of Mathematical Analysis|Walter Rudin|Mathematics|ACADEMIC
+Real and Complex Analysis|Walter Rudin|Mathematics|ACADEMIC
+Concrete Mathematics|Ronald L. Graham, Donald E. Knuth & Oren Patashnik|Mathematics|ACADEMIC
+Discrete Mathematics and Its Applications|Kenneth H. Rosen|Mathematics|ACADEMIC
+Elementary Number Theory|David M. Burton|Mathematics|ACADEMIC
+An Introduction to Probability Theory and Its Applications|William Feller|Mathematics|ACADEMIC
+Introduction to Probability|Dimitri P. Bertsekas & John N. Tsitsiklis|Mathematics|ACADEMIC
+Numerical Analysis|Richard L. Burden & J. Douglas Faires|Mathematics|ACADEMIC
+Higher Engineering Mathematics|B.S. Grewal|Mathematics|ACADEMIC
+Mathematics for Machine Learning|Marc Peter Deisenroth, A. Aldo Faisal & Cheng Soon Ong|Mathematics|ACADEMIC
+A First Course in Probability|Sheldon Ross|Mathematics|ACADEMIC
+Schaum's Outline of Discrete Mathematics|Seymour Lipschutz|Mathematics|ACADEMIC
+NCERT Mathematics Class 11|NCERT|Mathematics|ACADEMIC
+NCERT Mathematics Class 12|NCERT|Mathematics|ACADEMIC
+Advanced Engineering Mathematics|Erwin Kreyszig|Mathematics|ACADEMIC
+Molecular Biology of the Cell|Bruce Alberts|Biology|ACADEMIC
+Lehninger Principles of Biochemistry|David L. Nelson & Michael M. Cox|Biology|ACADEMIC
+Campbell Biology|Lisa A. Urry, Michael L. Cain, Steven A. Wasserman, Peter V. Minorsky & Jane B. Reece|Biology|ACADEMIC
+Genetics: A Conceptual Approach|Benjamin A. Pierce|Biology|ACADEMIC
+Microbiology: An Introduction|Gerard J. Tortora, Berdell R. Funke & Christine L. Case|Biology|ACADEMIC
+Gray's Anatomy|Henry Gray|Biology|ACADEMIC
+Molecular Cell Biology|Harvey Lodish|Biology|ACADEMIC
+NCERT Biology Class 11|NCERT|Biology|ACADEMIC
+NCERT Biology Class 12|NCERT|Biology|ACADEMIC
+Operating System Concepts|Abraham Silberschatz, Peter B. Galvin & Greg Gagne|Computer Science|ACADEMIC
+Computer Networks|Andrew S. Tanenbaum & David J. Wetherall|Computer Science|ACADEMIC
+Database System Concepts|Abraham Silberschatz, Henry F. Korth & S. Sudarshan|Computer Science|ACADEMIC
+Artificial Intelligence: A Modern Approach|Stuart Russell & Peter Norvig|Computer Science|ACADEMIC
+Compilers: Principles, Techniques, and Tools|Alfred V. Aho, Monica S. Lam, Ravi Sethi & Jeffrey D. Ullman|Computer Science|ACADEMIC
+Modern Operating Systems|Andrew S. Tanenbaum|Computer Science|ACADEMIC
+Computer Organization and Design|David A. Patterson & John L. Hennessy|Computer Science|ACADEMIC
+Data Communications and Networking|Behrouz A. Forouzan|Computer Science|ACADEMIC
+Software Engineering|Ian Sommerville|Computer Science|ACADEMIC
+Introduction to Algorithms|Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest & Clifford Stein|Computer Science|ACADEMIC
+Structure and Interpretation of Computer Programs|Harold Abelson & Gerald Jay Sussman|Computer Science|ACADEMIC
+The Art of Computer Programming, Volume 1|Donald E. Knuth|Computer Science|ACADEMIC
+Deep Learning|Ian Goodfellow, Yoshua Bengio & Aaron Courville|Computer Science|ACADEMIC
+Pattern Recognition and Machine Learning|Christopher M. Bishop|Computer Science|ACADEMIC
+The Elements of Statistical Learning|Trevor Hastie, Robert Tibshirani & Jerome Friedman|Computer Science|ACADEMIC
+Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow|Aurelien Geron|Computer Science|ACADEMIC
+Clean Code|Robert C. Martin|Computer Science|ACADEMIC
+The Pragmatic Programmer|Andrew Hunt & David Thomas|Computer Science|ACADEMIC
+Design Patterns|Erich Gamma, Richard Helm, Ralph Johnson & John Vlissides|Computer Science|ACADEMIC
+Refactoring|Martin Fowler|Computer Science|ACADEMIC
+Effective Java|Joshua Bloch|Computer Science|ACADEMIC
+Head First Java|Kathy Sierra & Bert Bates|Computer Science|ACADEMIC
+Spring in Action|Craig Walls|Computer Science|ACADEMIC
+Java Concurrency in Practice|Brian Goetz|Computer Science|ACADEMIC
+Head First Design Patterns|Eric Freeman & Elisabeth Robson|Computer Science|ACADEMIC
+Clean Architecture|Robert C. Martin|Computer Science|ACADEMIC
+Working Effectively with Legacy Code|Michael Feathers|Computer Science|ACADEMIC
+The Mythical Man-Month|Frederick P. Brooks Jr.|Computer Science|ACADEMIC
+The Phoenix Project|Gene Kim, Kevin Behr & George Spafford|Computer Science|ACADEMIC
+The DevOps Handbook|Gene Kim, Jez Humble, Patrick Debois & John Willis|Computer Science|ACADEMIC
+Computer Science: An Overview|J. Glenn Brookshear|Computer Science|ACADEMIC
+Digital Design and Computer Architecture|David Money Harris & Sarah L. Harris|Computer Science|ACADEMIC
+Cryptography and Network Security|William Stallings|Computer Science|ACADEMIC
+Engineering Mechanics: Dynamics|J.L. Meriam & L.G. Kraige|Engineering|ACADEMIC
+Strength of Materials|R.K. Bansal|Engineering|ACADEMIC
+Basic Electrical Engineering|V.K. Mehta & Rohit Mehta|Engineering|ACADEMIC
+Signals and Systems|Alan V. Oppenheim & Alan S. Willsky|Engineering|ACADEMIC
+Control Systems Engineering|Norman S. Nise|Engineering|ACADEMIC
+Fluid Mechanics|Frank M. White|Engineering|ACADEMIC
+Heat Transfer|J.P. Holman|Engineering|ACADEMIC
+Engineering Thermodynamics|P.K. Nag|Engineering|ACADEMIC
+Surveying|B.C. Punmia|Engineering|ACADEMIC
+Materials Science and Engineering|William D. Callister|Engineering|ACADEMIC
+Digital Signal Processing|John G. Proakis & Dimitris G. Manolakis|Engineering|ACADEMIC
+Fundamentals of Engineering Thermodynamics|Michael J. Moran & Howard N. Shapiro|Engineering|ACADEMIC
+Electronic Devices and Circuit Theory|Robert L. Boylestad & Louis Nashelsky|Engineering|ACADEMIC
+One Piece|Eiichiro Oda|Shonen|MANGA
+Naruto|Masashi Kishimoto|Shonen|MANGA
+Bleach|Tite Kubo|Shonen|MANGA
+Dragon Ball|Akira Toriyama|Shonen|MANGA
+Dr. Slump|Akira Toriyama|Shonen|MANGA
+Death Note|Tsugumi Ohba & Takeshi Obata|Shonen|MANGA
+Bakuman|Tsugumi Ohba & Takeshi Obata|Shonen|MANGA
+Fullmetal Alchemist|Hiromu Arakawa|Shonen|MANGA
+Attack on Titan|Hajime Isayama|Shonen|MANGA
+Demon Slayer: Kimetsu no Yaiba|Koyoharu Gotouge|Shonen|MANGA
+Jujutsu Kaisen|Gege Akutami|Shonen|MANGA
+My Hero Academia|Kohei Horikoshi|Shonen|MANGA
+Chainsaw Man|Tatsuki Fujimoto|Shonen|MANGA
+Spy x Family|Tatsuya Endo|Shonen|MANGA
+Tokyo Ghoul|Sui Ishida|Seinen|MANGA
+Berserk|Kentaro Miura|Seinen|MANGA
+Vagabond|Takehiko Inoue|Seinen|MANGA
+Slam Dunk|Takehiko Inoue|Shonen|MANGA
+Vinland Saga|Makoto Yukimura|Seinen|MANGA
+Monster|Naoki Urasawa|Seinen|MANGA
+20th Century Boys|Naoki Urasawa|Seinen|MANGA
+Pluto|Naoki Urasawa|Seinen|MANGA
+Nana|Ai Yazawa|Shojo|MANGA
+Fruits Basket|Natsuki Takaya|Shojo|MANGA
+Sailor Moon|Naoko Takeuchi|Shojo|MANGA
+Cardcaptor Sakura|CLAMP|Shojo|MANGA
+Neon Genesis Evangelion|Yoshiyuki Sadamoto|Seinen|MANGA
+Akira|Katsuhiro Otomo|Seinen|MANGA
+Ghost in the Shell|Masamune Shirow|Seinen|MANGA
+Astro Boy|Osamu Tezuka|Shonen|MANGA
+Buddha|Osamu Tezuka|Seinen|MANGA
+Phoenix|Osamu Tezuka|Seinen|MANGA
+Black Jack|Osamu Tezuka|Seinen|MANGA
+Rurouni Kenshin|Nobuhiro Watsuki|Shonen|MANGA
+Yu Yu Hakusho|Yoshihiro Togashi|Shonen|MANGA
+Hunter x Hunter|Yoshihiro Togashi|Shonen|MANGA
+JoJo's Bizarre Adventure|Hirohiko Araki|Shonen|MANGA
+Fist of the North Star|Buronson & Tetsuo Hara|Shonen|MANGA
+Saint Seiya|Masami Kurumada|Shonen|MANGA
+Haikyu!!|Haruichi Furudate|Shonen|MANGA
+Kuroko's Basketball|Tadatoshi Fujimaki|Shonen|MANGA
+Blue Lock|Muneyuki Kaneshiro & Yusuke Nomura|Shonen|MANGA
+One-Punch Man|ONE & Yusuke Murata|Seinen|MANGA
+Mob Psycho 100|ONE|Shonen|MANGA
+Blue Exorcist|Kazue Kato|Shonen|MANGA
+Fairy Tail|Hiro Mashima|Shonen|MANGA
+Rave Master|Hiro Mashima|Shonen|MANGA
+Black Clover|Yuki Tabata|Shonen|MANGA
+D.Gray-man|Katsura Hoshino|Shonen|MANGA
+Soul Eater|Atsushi Ohkubo|Shonen|MANGA
+Fire Force|Atsushi Ohkubo|Shonen|MANGA
+Dr. Stone|Riichiro Inagaki & Boichi|Shonen|MANGA
+The Promised Neverland|Kaiu Shirai & Posuka Demizu|Shonen|MANGA
+Food Wars!: Shokugeki no Soma|Yuto Tsukuda & Shun Saeki|Shonen|MANGA
+Assassination Classroom|Yusei Matsui|Shonen|MANGA
+Gintama|Hideaki Sorachi|Shonen|MANGA
+Kaguya-sama: Love Is War|Aka Akasaka|Seinen|MANGA
+Oshi no Ko|Aka Akasaka & Mengo Yokoyari|Seinen|MANGA
+Horimiya|HERO & Daisuke Hagiwara|Shojo|MANGA
+Your Lie in April|Naoshi Arakawa|Shonen|MANGA
+A Silent Voice|Yoshitoki Oima|Shonen|MANGA
+To Your Eternity|Yoshitoki Oima|Shonen|MANGA
+March Comes in Like a Lion|Chica Umino|Seinen|MANGA
+Honey and Clover|Chica Umino|Josei|MANGA
+Ouran High School Host Club|Bisco Hatori|Shojo|MANGA
+Maid Sama!|Hiro Fujiwara|Shojo|MANGA
+Skip Beat!|Yoshiki Nakamura|Shojo|MANGA
+Nausicaa of the Valley of the Wind|Hayao Miyazaki|Seinen|MANGA
+Lone Wolf and Cub|Kazuo Koike & Goseki Kojima|Seinen|MANGA
+Golgo 13|Takao Saito|Seinen|MANGA
+Kingdom|Yasuhisa Hara|Seinen|MANGA
+The Seven Deadly Sins|Nakaba Suzuki|Shonen|MANGA
+Magi: The Labyrinth of Magic|Shinobu Ohtaka|Shonen|MANGA
+Noragami|Adachitoka|Shonen|MANGA
+The Ancient Magus' Bride|Kore Yamazaki|Shonen|MANGA
+Beastars|Paru Itagaki|Seinen|MANGA
+Dorohedoro|Q Hayashida|Seinen|MANGA
+Hell's Paradise: Jigokuraku|Yuji Kaku|Shonen|MANGA
+Sakamoto Days|Yuto Suzuki|Shonen|MANGA
+Kaiju No. 8|Naoya Matsumoto|Shonen|MANGA
+Frieren: Beyond Journey's End|Kanehito Yamada & Tsukasa Abe|Shonen|MANGA
+Delicious in Dungeon|Ryoko Kui|Seinen|MANGA
+Made in Abyss|Akihito Tsukushi|Seinen|MANGA
+Wotakoi: Love Is Hard for Otaku|Fujita|Josei|MANGA
+Given|Natsuki Kizu|Shojo|MANGA
+Banana Fish|Akimi Yoshida|Shojo|MANGA
+Paradise Kiss|Ai Yazawa|Josei|MANGA
+Inuyasha|Rumiko Takahashi|Shonen|MANGA
+Ranma 1/2|Rumiko Takahashi|Shonen|MANGA
+Urusei Yatsura|Rumiko Takahashi|Shonen|MANGA
+Maison Ikkoku|Rumiko Takahashi|Seinen|MANGA
+Case Closed|Gosho Aoyama|Shonen|MANGA
+Hikaru no Go|Yumi Hotta & Takeshi Obata|Shonen|MANGA
+The Prince of Tennis|Takeshi Konomi|Shonen|MANGA
+Captain Tsubasa|Yoichi Takahashi|Shonen|MANGA
+Ashita no Joe|Asao Takamori & Tetsuya Chiba|Shonen|MANGA
+Touch|Mitsuru Adachi|Shonen|MANGA
+Cross Game|Mitsuru Adachi|Shonen|MANGA
+Great Teacher Onizuka|Tooru Fujisawa|Seinen|MANGA
+Yu-Gi-Oh!|Kazuki Takahashi|Shonen|MANGA
+Doraemon|Fujiko F. Fujio|Kodomo|MANGA
+Crayon Shin-chan|Yoshito Usui|Kodomo|MANGA
+Chibi Maruko-chan|Momoko Sakura|Kodomo|MANGA
+Sazae-san|Machiko Hasegawa|Kodomo|MANGA
+Lupin III|Monkey Punch|Seinen|MANGA
+City Hunter|Tsukasa Hojo|Seinen|MANGA
+ReLIFE|Yayoiso|Seinen|MANGA
+Tokyo Revengers|Ken Wakui|Shonen|MANGA
+The Apothecary Diaries|Natsu Hyuuga & Nekokurage|Seinen|MANGA
+Oyasumi Punpun|Inio Asano|Seinen|MANGA
+Solanin|Inio Asano|Seinen|MANGA
+Ajin: Demi-Human|Gamon Sakurai|Seinen|MANGA
+Parasyte|Hitoshi Iwaaki|Seinen|MANGA
+Gantz|Hiroya Oku|Seinen|MANGA
+Blame!|Tsutomu Nihei|Seinen|MANGA
+Knights of Sidonia|Tsutomu Nihei|Seinen|MANGA
+Yotsuba&!|Kiyohiko Azuma|Kodomo|MANGA
+Azumanga Daioh|Kiyohiko Azuma|Seinen|MANGA
+Nichijou|Keiichi Arawi|Seinen|MANGA
+K-On!|Kakifly|Seinen|MANGA
+Chobits|CLAMP|Seinen|MANGA
+xxxHolic|CLAMP|Seinen|MANGA
+Tsubasa: Reservoir Chronicle|CLAMP|Shonen|MANGA
+Vampire Knight|Matsuri Hino|Shojo|MANGA
+Kamisama Kiss|Julietta Suzuki|Shojo|MANGA
+Ao Haru Ride|Io Sakisaka|Shojo|MANGA
+Strobe Edge|Io Sakisaka|Shojo|MANGA
+Wolf Girl and Black Prince|Ayu Watanabe|Shojo|MANGA
+Kimi ni Todoke|Karuho Shiina|Shojo|MANGA
+Boys Over Flowers|Yoko Kamio|Shojo|MANGA
+Nodame Cantabile|Tomoko Ninomiya|Josei|MANGA
+Chihayafuru|Yuki Suetsugu|Josei|MANGA
+Princess Jellyfish|Akiko Higashimura|Josei|MANGA
+Tokyo Tarareba Girls|Akiko Higashimura|Josei|MANGA
+Yona of the Dawn|Mizuho Kusanagi|Shojo|MANGA
+Snow White with the Red Hair|Sorata Akizuki|Shojo|MANGA
+The Wallflower|Tomoko Hayakawa|Shojo|MANGA
+Blue Period|Tsubasa Yamaguchi|Seinen|MANGA
+Komi Can't Communicate|Tomohito Oda|Shonen|MANGA
+The Quintessential Quintuplets|Negi Haruba|Shonen|MANGA
+Rent-a-Girlfriend|Reiji Miyajima|Shonen|MANGA
+Domestic Girlfriend|Kei Sasuga|Shonen|MANGA
+Kakegurui|Homura Kawamoto & Toru Naomura|Seinen|MANGA
+Grand Blue Dreaming|Kenji Inoue & Kimitake Yoshioka|Seinen|MANGA
+Golden Kamuy|Satoru Noda|Seinen|MANGA
+Cells at Work!|Akane Shimizu|Shonen|MANGA
+The Way of the Househusband|Kousuke Oono|Seinen|MANGA
+Witch Hat Atelier|Kamome Shirahama|Shonen|MANGA
+Toilet-Bound Hanako-kun|AidaIro|Shonen|MANGA
+Black Butler|Yana Toboso|Shonen|MANGA
+Seraph of the End|Takaya Kagami & Yamato Yamamoto|Shonen|MANGA
+Dandadan|Yukinobu Tatsu|Shonen|MANGA
+Undead Unluck|Yoshifumi Tozuka|Shonen|MANGA
+Mashle|Hajime Komoto|Shonen|MANGA
+The Elusive Samurai|Yusei Matsui|Shonen|MANGA
+Astra Lost in Space|Kenta Shinohara|Shonen|MANGA
+A Bride's Story|Kaoru Mori|Seinen|MANGA
+Emma|Kaoru Mori|Seinen|MANGA
+The Girl from the Other Side|Nagabe|Seinen|MANGA
+My Lesbian Experience with Loneliness|Kabi Nagata|Josei|MANGA
+Solo Leveling|Chugong & DUBU|Action|MANHWA
+Tower of God|SIU|Fantasy|MANHWA
+The God of High School|Yongje Park|Action|MANHWA
+Noblesse|Son Jeho & Lee Kwangsu|Action|MANHWA
+Lookism|Park Tae-jun|Drama|MANHWA
+True Beauty|Yaongyi|Romance|MANHWA
+The Remarried Empress|Alphatart & SUMPUL|Romance|MANHWA
+Who Made Me a Princess|Plutus & Spoon|Romance|MANHWA
+Omniscient Reader's Viewpoint|Sing Shong & Sleepy-C|Fantasy|MANHWA
+The Gamer|Sung Sang-young|Fantasy|MANHWA
+Sweet Home|Kim Carnby & Hwang Young-chan|Horror|MANHWA
+Bastard|Kim Carnby & Hwang Young-chan|Thriller|MANHWA
+Killing Stalking|Koogi|Thriller|MANHWA
+The Breaker|Jeon Geuk-jin & Park Jin-hwan|Action|MANHWA
+Ragnarok|Lee Myung-jin|Fantasy|MANHWA
+Priest|Min-Woo Hyung|Horror|MANHWA
+Island|Youn In-wan & Yang Kyung-il|Horror|MANHWA
+Shin Angyo Onshi|Youn In-wan & Yang Kyung-il|Fantasy|MANHWA
+Freezing|Lim Dal-young & Kim Kwang-hyun|Action|MANHWA
+Girls of the Wild's|Hun & Zhena|Action|MANHWA
+The Sound of Your Heart|Jo Seok|Comedy|MANHWA
+Yumi's Cells|Lee Dong-gun|Romance|MANHWA
+Cheese in the Trap|Soonkki|Romance|MANHWA
+Wind Breaker|Jo Yong-seok|Sports|MANHWA
+Dice: The Cube That Changes Everything|Yunhyun|Fantasy|MANHWA
+The Horizon|Jeong Ji-hoon|Drama|MANHWA
+The Boxer|JH|Sports|MANHWA
+Villains Are Destined to Die|Gwon Gyeoeul & SUOL|Romance|MANHWA
+Tomb Raider King|San.G & 3B2S|Fantasy|MANHWA
+Nano Machine|Han-Joong-Wueol-Ya & Geumgangbulgoe|Action|MANHWA
